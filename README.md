@@ -1,6 +1,6 @@
 # Globus Medical - Patient Transaction & Reporting System (POC)
 
-A production-minded full-stack Proof-of-Concept developed for **Globus Medical** to demonstrate a secure Patient Transaction and Reporting workflow using **Angular 19**, **Spring Boot 3.4 / Java 21**, **Spring Security with JWT and RBAC**, and relational SQL persistence.
+A full-stack Proof-of-Concept developed to demonstrate a secure Patient Transaction and Reporting workflow using **Angular 19**, **Spring Boot 3.4 / Java 21**, **Spring Security with JWT and RBAC**, and relational SQL persistence.
 
 The application supports patient registration, searchable reference data, reporting, role-based access control, validation, request tracing, CSV export, and printable patient summaries.
 
